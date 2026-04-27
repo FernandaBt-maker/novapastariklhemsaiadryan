@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aplicação — Sessão Estratégica · NORTH</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <script src="script.js"></script>
+    <!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-MBTJBBSC"
+    height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+    <!-- End Google Tag Manager (noscript) -->
+    
+    <div id="progress-bar-wrap"><div id="progress-bar"></div></div>
+    
+    <div id="top-nav">
+      <div class="nav-logo">
+        
+      </div>
+      <span class="nav-step" id="nav-step-label"></span>
+    </div>
+    
+    <!-- ═══════ INTRO ═══════ -->
+    <div class="screen active" id="screen-intro">
+      <div class="intro-logo">
+        
+        </div>
+      <div class="intro-badge">O norte que seu negócio precisa</div>
+      <h1 class="intro-title">
+        Transfromação<br> <span>estratégica.</span>
+      </h1>
+      <div class="intro-info">
+        <div class="intro-info-item">
+          <div class="val">~8</div>
+          <div class="lbl">minutos</div>
+        </div>
+        <div class="intro-info-item">
+          <div class="val">100%</div>
+          <div class="lbl">estratégico</div>
+        </div>
+      </div>
+      <button class="btn-primary" onclick="startForm()">
+        Começar aplicação
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+      </button>
+      <p class="intro-note">
+        Ao responder, você já ativa sua trajetória North<br>
+        nos encontramos no final.
+      </p>
+    </div>
+    
+    <!-- ═══════ QUESTION ═══════ -->
+    <div class="screen" id="screen-question">
+      <div class="q-wrap">
+        <div class="q-block-label" id="q-block-label"></div>
+        <div class="q-divider"></div>
+        <h2 class="q-text" id="q-text"></h2>
+        <p class="q-sub" id="q-sub"></p>
+        <div id="q-input-area"></div>
+        <div class="q-nav">
+          <button class="btn-back" id="btn-back" onclick="goBack()">← Voltar</button>
+          <button class="btn-next" id="btn-next" onclick="goNext()">
+            Continuar
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </button>
+          <span class="nav-hint" id="nav-hint"></span>
+        </div>
+      </div>
+    </div>
+    
+    <!-- ═══════ BLOCK TRANSITION ═══════ -->
+    <div class="screen" id="screen-block">
+      <div class="block-transition">
+        <div class="block-num" id="bt-num"></div>
+        <h2 class="block-title" id="bt-title"></h2>
+        <p class="block-desc" id="bt-desc"></p>
+        <button class="btn-primary" onclick="dismissBlock()">
+          Continuar
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </button>
+      </div>
+    </div>
+    
+    <!-- ═══════ FINAL ═══════ -->
+    <div class="screen" id="screen-final">
+      <div class="final-logo">
+      
+        </div>
+      <div class="final-compass" id="final-compass">
+        
+      </div>
+      <h2 class="final-title">Aplicação <span>recebida.</span></h2>
+      <p class="final-sub">
+        Obrigado pelo envio.<br>
+        Vamos analisar sua aplicação e em breve<br>
+        entramos em contato<br>
+      </p>
+    </div>
+
+</body>
+</html>
